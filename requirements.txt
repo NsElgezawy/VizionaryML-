@@ -1,0 +1,10 @@
+customtkinter
+Pillow
+pandas
+numpy
+scipy
+matplotlib
+seaborn
+scikit-learn
+category_encoders
+openpyxl
