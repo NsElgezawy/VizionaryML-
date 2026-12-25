@@ -78,7 +78,7 @@ pip install -r requirements.txt
 
 ### 3. Run the app
 
-Run it from the repository root so the app can find its `images/` folder:
+Run the app (it resolves its `images/` folder relative to the repository, so any working directory works):
 
 ```bash
 python Codes/Project.py
