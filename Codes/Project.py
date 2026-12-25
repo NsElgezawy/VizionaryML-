@@ -123,7 +123,8 @@ class AppLogic:
         self.initialize_preprocessing_methods()
 
     def load_image(self, filename):
-        return Image.open(os.path.join("images", filename))
+        repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        return Image.open(os.path.join(repo_root, "images", filename))
 
     
     def initial_frame(self):
