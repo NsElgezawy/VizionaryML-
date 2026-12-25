@@ -27,9 +27,8 @@ from sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay
 from scipy import stats
 
 def drop_empty_cols(df):
-    for i in df:
-        if (df[i].isnull().sum()/df.shape[0])/100 >50:
-            df.drop(i,inplace=True)
+    empty_cols = [i for i in df.columns if df[i].isnull().mean() > 0.5]
+    df.drop(columns=empty_cols, inplace=True)
 
 def object_types_to_categorical(df):
     for j in df.select_dtypes(include="object"):
